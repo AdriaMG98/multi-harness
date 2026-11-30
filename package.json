@@ -1,0 +1,10 @@
+{
+  "name": "multi-harness",
+  "version": "1.0.0",
+  "description": "One AGENTS.md for Claude Code, Codex, OpenCode and Hermes: link it once, edit it in one place. Plus a fix for Codex silently ignoring untrusted hooks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Adrià Martínez",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test pruebas/instalar-arnes.test.mjs pruebas/adaptador-hermes.test.mjs pruebas/codex-confiar-hooks.test.mjs" }
+}
